@@ -1,0 +1,11 @@
+# udev rule for Sound Blaster CA0132 line-out fix
+# Enables the rear line-out pin and external amplifier on boot
+#
+# Adjust KERNEL=="hwC1D1" if your card uses a different index:
+#   Use `ls /dev/snd/hwC*` to find the correct device for your CA0132 card.
+#
+# Install:
+#   sudo cp 99-sbaudio-fix.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules
+#   sudo udevadm trigger --subsystem-match=sound
+ACTION=="add", SUBSYSTEM=="sound", KERNEL=="hwC1D1", RUN+="/usr/local/bin/sbaudio-fix.sh"

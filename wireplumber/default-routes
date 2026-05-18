@@ -1,0 +1,13 @@
+# WirePlumber default routes file
+# Place in: ~/.local/state/wireplumber/default-routes
+#
+# This tells WirePlumber to use the line-out port as the active route
+# for the CA0132 analog stereo output.
+#
+# IMPORTANT: Adjust the card name to match your system:
+#   Find it with: pactl list cards short
+#   Look for "alsa_card.pci-XXXX_XX_XX.X" matching your Creative card.
+
+[default-routes]
+alsa_card.pci-0000_09_00.0:profile:output:analog-stereo+input:analog-stereo=["analog-output-lineout;output-speaker"]
+alsa_card.pci-0000_09_00.0:output:analog-output-lineout;output-speaker={"channelVolumes":[0.314422, 0.314422], "mute":false, "latencyOffsetNsec":0, "channelMap":["FL", "FR"]}
