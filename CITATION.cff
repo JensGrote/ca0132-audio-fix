@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this fix in your work, please cite it as below."
+title: "CA0132 Sound Blaster Audio Fix for Linux"
+authors:
+  - name: "Jens Grote"
+    email: "derchiefhb@users.noreply.github.com"
+    orcid: ""
+date-released: 2026-05-18
+url: "https://github.com/JensGrote/ca0132-audio-fix"
+repository-code: "https://github.com/JensGrote/ca0132-audio-fix"
+type: software
+license: MIT
+description: "Fix for Creative Sound Blaster CA0132 (Sound Core3D) audio cards under Linux with PipeWire. Enables rear line-out by patching HDA pin control registers and installing missing DSP firmware."
+keywords:
+  - linux
+  - sound-blaster
+  - ca0132
+  - hda
+  - pipewire
+  - audio-fix
